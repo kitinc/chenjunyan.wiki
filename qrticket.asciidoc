@@ -1,32 +1,32 @@
 						新規アカウント userinsert.php
 目的：新規アカウントの作成
 構成：
-. アカウント：user_name (input type=text、６－５０バイト、not null、英数字だけ)
-. パスワード：user_password (input type=password、６－１２バイト、not null、最初の一文字は大字英語、次は英数字だけ)
-. 確認パスワード：password_certification (input type=password、６－１２バイト、not null、最初の一文字は大字英語、次は英数字だけ)
-. メールアドレス：user_email (input type=mail、max:100バイト、not null、最初の一文字は英数字、二番目から英数字と"_"できる)
-. 携帯番号：user_telphone (input type=text、必ず11位、数字だけ)
-. 性別：user_gender (input type=radio、value="男","女")
-. 誕生日：user_birthday (input type=date XX,XX,XXの形式、数字だけ)
-. 提出ボタン：(input type=submit value=提出)
+1. アカウント：user_name (input type=text、６－５０バイト、not null、英数字だけ)
+2. パスワード：user_password (input type=password、６－１２バイト、not null、最初の一文字は大字英語、次は英数字だけ)
+3. 確認パスワード：password_certification (input type=password、６－１２バイト、not null、最初の一文字は大字英語、次は英数字だけ)
+4. メールアドレス：user_email (input type=mail、max:100バイト、not null、最初の一文字は英数字、二番目から英数字と"_"できる)
+5. 携帯番号：user_telphone (input type=text、必ず11位、数字だけ)
+6. 性別：user_gender (input type=radio、value="男","女")
+7. 誕生日：user_birthday (input type=date XX,XX,XXの形式、数字だけ)
+8. 提出ボタン：(input type=submit value=提出)
 
 						
 						お客さん登録画面 userlogin.php
 目的：既に存在した客さんのアカウントを登録する
 構成：us
-. アカウント：user_name (input type=text、６－５０バイト、not null、英数字だけ)
-. パスワード：user_password (input type=password、６－１２バイト、not null、最初の一文字は大字英語、次は英数字だけ)
-. 登録ボタン：(input type=submit value=登録)
-. 新規ボタン：(input type=submit value=新規 action="")
-. パスワード修正:(input type=submit value=repassword)
+1. アカウント：user_name (input type=text、６－５０バイト、not null、英数字だけ)
+2. パスワード：user_password (input type=password、６－１２バイト、not null、最初の一文字は大字英語、次は英数字だけ)
+3. 登録ボタン：(input type=submit value=登録)
+4. 新規ボタン：(input type=submit value=新規 action="")
+5. パスワード修正:(input type=submit value=repassword)
 
 
 						管理員登録画面 adminlogin.php
 目的：既に存在した管理員アカウントを登録する
 構成：
-. アカウント：admin_name (input type=text、６－５０バイト、not null、英数字だけ)
-. パスワード：admin_password (input type=password、６－１２バイト、not null、最初の一文字は大字英語、次は英数字だけ)
-. 登録ボタン：(input type=submit value=登録)
+1. アカウント：admin_name (input type=text、６－５０バイト、not null、英数字だけ)
+2. パスワード：admin_password (input type=password、６－１２バイト、not null、最初の一文字は大字英語、次は英数字だけ)
+3. 登録ボタン：(input type=submit value=登録)
 
 
 						管理員登録した画面 admincontrol.php
