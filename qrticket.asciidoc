@@ -32,40 +32,32 @@
 						管理画面 admin_control.php
 目的：操作したいデータを選択（ユーザー、映画、チケット）
 構成：
-右上に管理員アカウント名前を出します（XXXさん、）
-ログアウトボタン：admin_loginout (input type=submit )
-ユーザーボタン：user_button(input type=submit action=userdata.php value=user)
-フィルムボタン：film_button(input type=submit action=filmdata.php value=film)
-チケットボタン：ticket_button(input type=submit action=ticketdata.php value=ticket)
+1. 右上に管理員アカウント名前を出します（XXXさん、）
+2. ログアウトボタン：admin_loginout (input type=submit )
+3. ユーザーボタン：user_button(input type=submit action=userdata.php value=user)
+4. フィルムボタン：film_button(input type=submit action=filmdata.php value=film)
+5. チケットボタン：ticket_button(input type=submit action=ticketdata.php value=ticket)
 
 
 						ユーザーデータ管理画面 user_data.php
 目的：ユーザーアカウントの管理
 構成：
-右上に管理員アカウント名前を出します（XXXさん、）
-ログアウトボタン：admin_loginout (input type=submit )
-ユーザーアカウントの情報表示する（user_name、user_password 、user_email、user_telphone、user_gender、user_birthday）
-修正ボタン：(input type=submit value=修正　crdeit_user.php)
-新規ボタン：return_button(input type=submit user_insert.php)
-戻るボタン：return_button(input type=submit admin_control.php)
+1. 右上に管理員アカウント名前を出します（XXXさん、）
+2. ログアウトボタン：admin_loginout (input type=submit )
+3. ユーザーアカウントの情報表示する（user_name、user_password 、user_email、user_telphone、user_gender、user_birthday）
+4. 修正ボタン：(input type=submit value=修正　crdeit_user.php)
+5. 新規ボタン：return_button(input type=submit user_insert.php)
+6. 戻るボタン：return_button(input type=submit admin_control.php)
 
 						アカウント修正画面 user_crdeit.php
 目的：ユーザーアカウントの変更などの操作
 構成：
-右上に管理員アカウント名前を出します（XXXさん、）
-ログアウトボタン：admin_loginout (input type=submit )
-指定したデータを表示（user_name、user_password 、user_email、user_telphone、user_gender、user_birthday）
-直接に書き直して、
-保存ボタン：(input type=submit value=保存)
-削除ボタン：（一回確認ボックスを出します、１．削除　２．キャンセル）
-キャンセルボタン：return_button(input type=submit admin_control.php)
+1. 右上に管理員アカウント名前を出します（XXXさん、）
+2. ログアウトボタン：admin_loginout (input type=submit )
+3. 指定したデータを表示（user_name、user_password 、user_email、user_telphone、user_gender、user_birthday）
+ 直接に書き直して、
+4. 保存ボタン：(input type=submit value=保存)
+5. 削除ボタン：（一回確認ボックスを出します、１．削除　２．キャンセル）
+6. キャンセルボタン：return_button(input type=submit admin_control.php)
 
 
-						ユーザーアカウント削除画面 admindelect.php
-目的：ユーザーアカウントを削除
-構成：
-右上に管理員アカウント名前を出します（XXXさん、）
-ログアウトボタン：admin_loginout (input type=submit )
-データーを表すボックス：<ul><li>選んだデータを表示する</li></ul>、
-削除ボタン：delect_button <input type=submit >
-キャンセルボタン：return_button(input type=submit action="admincontrol.php")
