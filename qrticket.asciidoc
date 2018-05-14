@@ -44,10 +44,9 @@
 構成：
 1. 右上に管理員アカウント名前を出します（XXXさん、）
 2. ログアウトボタン：admin_loginout (input type=submit )
-3. ユーザーアカウントの情報表示する（user_name、user_password 、user_email、user_telphone、user_gender、user_birthday）
-4. 修正ボタン：(input type=submit value=修正　crdeit_user.php)
-5. 新規ボタン：return_button(input type=submit user_insert.php)
-6. 戻るボタン：return_button(input type=submit admin_control.php)
+3. ユーザーアカウントの情報表示する（user_name、user_password 、user_email、user_telphone、user_gender、user_birthday）修正ボタン：(input type=submit value=修正　crdeit_user.php)
+4. 新規ボタン：return_button(input type=submit user_insert.php)
+5. 戻るボタン：return_button(input type=submit admin_control.php)
 
 						アカウント修正画面 user_crdeit.php
 目的：ユーザーアカウントの変更などの操作
@@ -58,6 +57,6 @@
  直接に書き直して、
 4. 保存ボタン：(input type=submit value=保存)
 5. 削除ボタン：（一回確認ボックスを出します、１．削除　２．キャンセル）
-6. キャンセルボタン：return_button(input type=submit admin_control.php)
+6. 戻るボタン：return_button( admin_control.php)
 
 
