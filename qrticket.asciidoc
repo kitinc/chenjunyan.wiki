@@ -1,4 +1,4 @@
-						新規アカウント userinsert.php
+						新規アカウント user_insert.php
 目的：新規アカウントの作成
 構成：
 1. アカウント：user_name (input type=text、６－５０バイト、not null、英数字だけ)
@@ -11,7 +11,7 @@
 8. 提出ボタン：(input type=submit value=提出)
 
 						
-						お客さん登録画面 userlogin.php
+						お客さん登録画面 user_login.php
 目的：既に存在した客さんのアカウントを登録する
 構成：
 1. アカウント：user_name (input type=text、６－５０バイト、not null、英数字だけ)
@@ -21,7 +21,7 @@
 5. パスワード修正:(input type=submit value=repassword)
 
 
-						管理員登録画面 adminlogin.php
+						管理員登録画面 admin_login.php
 目的：既に存在した管理員アカウントを登録する
 構成：
 1. アカウント：admin_name (input type=text、６－５０バイト、not null、英数字だけ)
@@ -29,7 +29,7 @@
 3. 登録ボタン：(input type=submit value=登録)
 
 
-						管理画面 admincontrol.php
+						管理画面 admin_control.php
 目的：操作したいデータを選択（ユーザー、映画、チケット）
 構成：
 右上に管理員アカウント名前を出します（XXXさん、）
@@ -39,31 +39,26 @@
 チケットボタン：ticket_button(input type=submit action=ticketdata.php value=ticket)
 
 
-						ユーザーデータ管理画面 userdata.php
+						ユーザーデータ管理画面 user_data.php
 目的：ユーザーアカウントの管理
 構成：
 右上に管理員アカウント名前を出します（XXXさん、）
 ログアウトボタン：admin_loginout (input type=submit )
 ユーザーアカウントの情報表示する（user_name、user_password 、user_email、user_telphone、user_gender、user_birthday）
+修正ボタン：(input type=submit value=修正　crdeit_user.php)
+新規ボタン：return_button(input type=submit user_insert.php)
+戻るボタン：return_button(input type=submit admin_control.php)
 
-修正ボタン：(input type=submit value=修正)
-キャンセルボタン：return_button(input type=submit action="admincontrol.php")
-
-
-						ユーザーアカウント増加画面 admininsert.php
-目的：ユーザーアカウントを増加
+						アカウント修正画面 user_crdeit.php
+目的：ユーザーアカウントの変更などの操作
 構成：
 右上に管理員アカウント名前を出します（XXXさん、）
 ログアウトボタン：admin_loginout (input type=submit )
-アカウント：user_name (input type=text、６－５０バイト、not null、英数字だけ)
-パスワード：user_password (input type=password、６－１２バイト、not null、最初の一文字は大字英語、次は英数字だけ)
-確認パスワード：password_certification (input type=password、６－１２バイト、not null、最初の一文字は大字英語、次は英数字だけ)
-メールアドレス：user_email (input type=mail、max:100バイト、not null、最初の一文字は英数字、二番目から英数字と"_"できる)
-携帯番号：user_telphone (input type=text、必ず11位、数字だけ)
-性別：user_gender (input type=radio、value="男","女")
-誕生日：user_birthday (input type=date XX,XX,XXの形式、数字だけ)
-増加ボタン：(input type=submit value=増加)
-キャンセルボタン：return_button(input type=submit action="admincontrol.php")
+指定したデータを表示（user_name、user_password 、user_email、user_telphone、user_gender、user_birthday）
+直接に書き直して、
+保存ボタン：(input type=submit value=保存)
+削除ボタン：（一回確認ボックスを出します、１．削除　２．キャンセル）
+キャンセルボタン：return_button(input type=submit admin_control.php)
 
 
 						ユーザーアカウント削除画面 admindelect.php
